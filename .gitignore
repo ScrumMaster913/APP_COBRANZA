@@ -1,0 +1,14 @@
+# Archivos subidos por usuarios (no versionar)
+/uploads/*
+!/uploads/.gitkeep
+!/uploads/.htaccess
+
+# Credenciales locales (si más adelante usás config.local.php)
+/config/config.local.php
+
+# Windows / editor
+Thumbs.db
+Desktop.ini
+*.log
+.idea/
+.vscode/
